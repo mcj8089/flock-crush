@@ -1,0 +1,25 @@
+Flock Crush — Slam the Crushers!
+
+Flock Crush is a hilarious one-button arcade crusher game, free to play on pipygames.com.
+
+A flock of chubby, goggle-wearing birds keeps flying in from the left, trying to steal your precious gears. You control a pair of giant industrial hydraulic crushers standing in the middle of the field. Click, tap or press SPACE to slam the jaws shut at the perfect moment and squish the incoming birds between them.
+
+How to play:
+- Click / tap anywhere, or press SPACE, to slam the crushers shut.
+- Birds caught between the jaws are crushed — the more birds you crush in a single slam, the bigger your combo bonus (score = combo squared!).
+- Birds that only get clipped by the edge of a jaw get kicked away — and they come back ANGRIER and faster.
+- Never let a single bird slip past the crushers, or your run is over.
+
+Tips:
+- Timing is everything: a full-jam multi-crush is worth way more than picking birds off one by one.
+- Watch the spawn rate — the flock keeps coming faster and faster.
+- Angry birds move quicker and are harder to line up. Plan your slams.
+
+Features:
+- One-button gameplay that anyone can pick up instantly
+- Endless survival difficulty that ramps up as you improve
+- Satisfying combo scoring with juicy cartoon effects
+- Best score saving
+- Works on desktop and mobile, landscape mode
+
+Play Flock Crush now on pipygames.com — how many birds can you crush in one slam?
